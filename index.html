@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Yash-Mishra Portfolio</title>
+</head>
+<body>
+
+    
+    <div class="header">
+        <!-- Header with background image -->
+        <div class="background-image"></div>
+
+        <!-- Profile picture and text -->
+        <div class="profile">
+            <img src="./profile-photo.jpeg" alt="Profile Picture" class="profile-picture">
+            <div class="profile-text">
+                <h1 class="Yash">Yash Mishra</h1>
+                <p class="Mishra">Yashm3945@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="follow-button">
+            <a href="https://www.linkedin.com/in/yash-mishra-8094a52a8/" class="instagram-button">My Linkdin</a>
+            
+            
+            
+        </div>
+        
+    </div>
+    <!-- content Part -->
+    <h2 class="project">Projects</h2>
+    <div class="projects-container">
+  
+
+        
+        <div class="project-card" onclick="openLink('https://github.com/Yashm3945')">
+            <img src="/1.jpeg" alt="Project 2">
+            <p class="project-title">Rent-Out | HTML, CSS, JavaScript, Node.js, Express.js, EJS, Bootstrap, MongoDB(Full-stack)</p>
+        </div>
+
+        <div class="project-card" onclick="openLink('https://github.com/Yashm3945/Heart_disease_prediction.git')">
+            <img src="/2.jpeg" alt="Project 2">
+            <p class="project-title">Heart Disease Prediction using Machine Learning | Python, Scikit-learn, Pandas, NumPy(Ml)</p>
+        </div>
+        <div class="project-card" onclick="openLink('https://github.com/Yashm3945')">
+            <img src="/3.jpeg" alt="Project 2">
+            <p class="project-title">MediMind AI – Intelligent Medical Assistant powered by LLMs</p>
+        </div>
+        
+        <div class="project-card" onclick="openLink('https://github.com/Yashm3945/sorting_Visluzier.git')">
+            <img src="/4.jpeg" alt="Project 1">
+            <p class="project-title">Sorting Visualizer: An interactive web app for visualizing sorting algorithms in real time</p>
+        </div>
+    
+    </div>
+
+    
+    
+    <div class="social-container">
+        <button class="button" onclick="openPDF('Yash_mishra_CV1.pdf')">Open my Resume</button>
+
+          
+        <div>
+           
+            <a href="https://www.linkedin.com/in/yash-mishra-8094a52a8/" target="_blank"><img src="/linkedin1.png" alt="Linkdin"></a>
+            <a href="https://github.com/Yashm3945" target="_blank"><img src="/github1.png" alt="GitHub"></a>
+            <a href="https://leetcode.com/u/yash_mishra__/" target="_blank"><img src="/code.png" alt="Leetcode"></a>
+            
+        </div>
+    </div>
+
+
+    <h2 class="project">My Learnings</h2>
+    <div class="skillset">
+    <div class="container2">
+        <div class="title">Programming</div>
+        <div class="tags-container">
+          <div class="box2">C++</div>
+          
+          <div class="box">C</div>
+          <div class="box">Python</div>
+          <div class="box">Java</div>
+          <div class="box">HTML</div>
+          <div class="box">CSS</div>
+          <div class="box">SQL</div>
+          <div class="box">JavaScript</div>
+          <div class="box">Node.js</div>
+          
+        </div>
+    
+      </div>
+
+      <div class="container2">
+        <div class="title">Data & Technology</div>
+        <div class="tags-container">
+          <div class="box2">Git</div>
+          <div class="box">AWS</div>
+          <div class="box2">Machine Learning</div>
+          <div class="box2">DSA</div>
+          <div class="box">MySql</div>
+          <div class="box">MongoDB</div>
+        </div>
+    
+      </div>
+
+     
+      <div class="container2">
+        <div class="title">Design & Visualization</div>
+        <div class="tags-container">
+          <div class="box2">Figma</div>
+          <div class="box">Canva</div>
+          <div class="box">Photoshop</div>
+          <div class="box2">PowerBI</div>
+          <div class="box">Tableau</div>
+          <div class="box">AutoCad</div>
+          <div class="box">UI/UX</div>
+        </div>
+    
+      </div>
+      <div class="container2">
+        <div class="title">Other Projects</div>
+        <div class="tags-container">
+          <div class="box2">Face_emoation_detection</div>
+          <div class="box2">Loan_approval_prediction</div>
+        </div>
+    
+      </div>
+    </div>
+
+
+
+
+
+    <div id="contact-form-overlay">
+        <div id="contact-form">
+            <!-- Your contact form content here -->
+            <h2>Contact Form</h2>
+            <!-- Add your form fields and submit button here -->
+            <button onclick="closeContactForm()">Close</button>
+        </div>
+    </div>
+
+    <h2 class="project">Courses</h2>
+
+    <div class="projects-container2">
+
+        <div class="project-card2" onclick="openLink('https://gehu.ac.in/')">
+
+            <img src="/gg.jpg" alt="Project 2">
+            <p class="title2">B Tech. CSE : 2023-2027</p>
+        </div>
+        <div class="project-card2" onclick="openLink('https://www.linkedin.com/posts/iamatharvapatil_deeplearning-deeplearningai-activity-7158860123665244160-qVcb?utm_source=share&utm_medium=member_desktop')">
+            <img src="/ibm.jpg" alt="Project 2">
+            <p class="title2">IBM SKILLSBUILD-Artificial Intelligence And Machine Learning</p>
+        </div>
+  
+
+        <div class="project-card2" onclick="openLink('https://www.linkedin.com/posts/iamatharvapatil_machinelearning-aws-certificationcomplete-activity-7084840496799322112-SvPo?utm_source=share&utm_medium=member_desktop')">
+            <img src="/hacker.jpg" alt="Project 1">
+            <p class="title2">Hacker-Rank Problem Solving</p>
+        </div>
+        
+        
+    
+    </div>
+
+    <h2 class="project">Other</h2>
+
+    <div class="projects-container2">
+
+        <div class="project-card2" >
+
+            <img src="/hackthon.jpg" alt="Project 2">
+            <p class="title2">Finalist National level Hackthon "Saarthi"</p>
+        </div>
+        <div class="project-card2" style="object-fit: cover;">
+            <img src="/gehu.jpeg" alt="Project 2">
+            <p class="title2">Selected among 8,000 students for ML Summer Camp-GEHU 2025</p>
+        </div>
+  
+            
+    </div>
+
+    <script>
+        function openContactForm() {
+            document.getElementById("contact-form-overlay").style.display = "flex";
+        }
+
+        function closeContactForm() {
+            document.getElementById("contact-form-overlay").style.display = "none";
+        }
+    
+            function openLink(link) {
+                window.location.href = link;
+            }
+            function openPDF(pdfPath) {
+    window.open(pdfPath, '_blank');
+  }
+    </script>
+
+</body>
+</html>
